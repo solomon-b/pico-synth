@@ -1,0 +1,30 @@
+# KiCad backup files
+*.bak
+*.bck
+*-bak
+*-cache.lib
+*-rescue.lib
+fp-info-cache
+*.kicad_pcb-bak
+*.sch-bak
+~*.kicad_*
+
+# KiCad temporary files
+*.000
+*.net
+*.dsn
+*.ses
+
+# LTspice files
+*.log
+*.raw
+*.net
+
+# Nix
+result
+result-*
+
+# OS files
+.DS_Store
+Thumbs.db
+/.direnv/*
